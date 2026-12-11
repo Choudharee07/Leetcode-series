@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0058-length-of-last-word](https://github.com/Choudharee07/Leetcode-series/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Choudharee07/Leetcode-series/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Choudharee07/Leetcode-series/tree/master/0151-reverse-words-in-a-string) |
+| [0171-excel-sheet-column-number](https://github.com/Choudharee07/Leetcode-series/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Choudharee07/Leetcode-series/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Choudharee07/Leetcode-series/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/Choudharee07/Leetcode-series/tree/master/0383-ransom-note) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0007-reverse-integer](https://github.com/Choudharee07/Leetcode-series/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Choudharee07/Leetcode-series/tree/master/0009-palindrome-number) |
+| [0171-excel-sheet-column-number](https://github.com/Choudharee07/Leetcode-series/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Choudharee07/Leetcode-series/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Choudharee07/Leetcode-series/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Choudharee07/Leetcode-series/tree/master/0204-count-primes) |
