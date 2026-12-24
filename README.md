@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0877-stone-game](https://github.com/Choudharee07/Leetcode-series/tree/master/0877-stone-game) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Choudharee07/Leetcode-series/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0922-sort-array-by-parity-ii](https://github.com/Choudharee07/Leetcode-series/tree/master/0922-sort-array-by-parity-ii) |
+| [0941-valid-mountain-array](https://github.com/Choudharee07/Leetcode-series/tree/master/0941-valid-mountain-array) |
 | [0997-find-the-town-judge](https://github.com/Choudharee07/Leetcode-series/tree/master/0997-find-the-town-judge) |
 | [1051-height-checker](https://github.com/Choudharee07/Leetcode-series/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/Choudharee07/Leetcode-series/tree/master/1089-duplicate-zeros) |
