@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Choudharee07/Leetcode-series/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Choudharee07/Leetcode-series/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2678-number-of-senior-citizens](https://github.com/Choudharee07/Leetcode-series/tree/master/2678-number-of-senior-citizens) |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/Choudharee07/Leetcode-series/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Choudharee07/Leetcode-series/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2864-maximum-odd-binary-number](https://github.com/Choudharee07/Leetcode-series/tree/master/2864-maximum-odd-binary-number) |
 | [3794-reverse-string-prefix](https://github.com/Choudharee07/Leetcode-series/tree/master/3794-reverse-string-prefix) |
